@@ -1,18 +1,18 @@
-# 🧠 StenoAI – Intelligent Speech & Text to Stenography Converter
+# StenoAI – Intelligent Speech & Text to Stenography Converter
 
-## 🚀 Overview
+##  Overview
 
 StenoAI is an AI-powered web application that converts **speech and text into stenography (shorthand notation)**. It helps stenographers, students, and professionals automate transcription and improve efficiency.
 
 ---
 
-## ❗ Problem Statement
+## Problem Statement
 
 Traditional stenography requires extensive training and high typing speed. Manual transcription is time-consuming and prone to errors, especially in real-time environments like courts and journalism.
 
 ---
 
-## 💡 Solution
+## Solution
 
 StenoAI uses **AI, speech recognition, and NLP** to:
 
@@ -23,22 +23,22 @@ StenoAI uses **AI, speech recognition, and NLP** to:
 
 ---
 
-## 🎯 Features
+##  Features
 
-* 🔐 User Authentication (Login/Register)
-* 📝 Text to Stenography Conversion
-* 🎤 Voice to Stenography (AI-based)
-* 📂 File Upload (TXT, PDF)
-* 📥 Download Output (TXT, PDF, DOCX)
-* 📜 Conversion History
-* ⚡ Real-Time Court Mode
-* 🤖 AI Suggestion Engine
-* 🔄 Hybrid Mode (Text + Steno view)
-* 🌙 Dark Mode UI
+*  User Authentication (Login/Register)
+*  Text to Stenography Conversion
+*  Voice to Stenography (AI-based)
+*  File Upload (TXT, PDF)
+*  Download Output (TXT, PDF, DOCX)
+*  Conversion History
+*  Real-Time Court Mode
+*  AI Suggestion Engine
+*  Hybrid Mode (Text + Steno view)
+*  Dark Mode UI
 
 ---
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 ### Frontend + Backend
 
@@ -68,13 +68,13 @@ StenoAI uses **AI, speech recognition, and NLP** to:
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 User → Streamlit UI → Speech Recognition → NLP → Steno Engine → Database → Output
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 ```bash
 git clone https://github.com/yourusername/stenoai.git
@@ -85,7 +85,7 @@ streamlit run app.py
 
 ---
 
-## 🌐 Deployment
+##  Deployment
 
 Deployed on:
 
@@ -93,7 +93,7 @@ Deployed on:
 
 ---
 
-## 📂 Folder Structure
+##  Folder Structure
 
 ```
 stenoai/
@@ -107,7 +107,7 @@ stenoai/
 
 ---
 
-## 🔮 Future Scope
+##  Future Scope
 
 * Multilingual stenography
 * Mobile application
@@ -115,7 +115,7 @@ stenoai/
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 Spurthi Halvi
 
